@@ -5,10 +5,10 @@
 //  1 STRINGS
 //  Convert this simple greeting to TypeScript and add proper types.
 
- let firstName = "Faith";
- let lastName = "Adeyemi";
- let fullName = firstName + " " + lastName;
- console.log("Hello, " + fullName + "!");
+//  let firstName = "Faith";
+//  let lastName = "Adeyemi";
+//  let fullName = firstName + " " + lastName;
+//  console.log("Hello, " + fullName + "!");
 
 // // Write your solution below this line
 

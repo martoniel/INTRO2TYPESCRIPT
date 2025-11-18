@@ -5,9 +5,8 @@ These exercises will help you practice the concepts you learned in class, includ
 Each task should be written in TypeScript (.ts) using the same structure and comment style from the previous class.
 You should write your code in each file and push your solution to your own branch when submitting.
 
-
-
 ## Folder Suggestion
+
 Session 2/
 │
 
@@ -33,16 +32,15 @@ Complete all tasks in TypeScript.
 
 Push your completed solutions to your own branch in the repository.
 
-
 ## 1. Type Alias and Function
 
 ### Scenario:
+
 You are creating an employee record system.
 Define a type alias for an employee ID that can be either a string or number.
 Write a function that takes this ID and returns a formatted string like:
 
 Employee ID: E1234
-
 
 ### Instructions:
 
@@ -55,11 +53,11 @@ Use template literals instead of string concatenation.
 ## 2. Tuples
 
 ### Scenario:
+
 Your company stores location data as a tuple of [latitude, longitude].
 Write a function that accepts this tuple and logs the location like:
 
 Location coordinates: 6.5244° N, 3.3792° E
-
 
 ### Instructions:
 
@@ -72,6 +70,7 @@ The function should not return anything.
 ## 3. Enums and Conditional Logic
 
 ### Scenario:
+
 You are building a small task manager. Each task can have a status: Pending, InProgress, or Completed.
 Use an enum to represent these statuses and write a function that prints a message based on the task’s status.
 
@@ -86,6 +85,7 @@ Use a switch or if statement to display different messages.
 ## 4. Interfaces and Interface Inheritance
 
 ### Scenario:
+
 Create an interface Person with name and age.
 Then extend it to Employee, adding department and salary.
 Create an object that follows the Employee structure and log its properties.
@@ -101,6 +101,7 @@ Use template literals to display the details.
 ## 5. Classes and Access Modifiers
 
 ### Scenario:
+
 Create a Car class with:
 
 brand (public)
@@ -124,6 +125,7 @@ Create a subclass ElectricCar that extends Car and adds a batteryLife property.
 ## 6. Mini Project: Student Management System
 
 ### Scenario:
+
 Build a small student management system using what you have learned.
 
 ### Requirements:
@@ -159,6 +161,7 @@ Keep your code organized and readable.
 ## 7. Bonus Challenge
 
 ### Scenario:
+
 You are creating a Transaction system for a fintech app.
 
 Each transaction should store:
@@ -173,11 +176,11 @@ a method that prints a summary like:
 
 Transaction #TX100: Deposit of ₦5000 successful.
 
-
 ### Extra:
+
 Use enums where the keys and values are different, for example:
 
 enum TransactionType {
-  Deposit = "DEPOSIT",
-  Withdrawal = "WITHDRAWAL",
+Deposit = "DEPOSIT",
+Withdrawal = "WITHDRAWAL",
 }
